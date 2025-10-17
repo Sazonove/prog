@@ -1,0 +1,52 @@
+{
+  "1": {
+    "id": "1",
+    "title": "Введение в HTML",
+    "description": "Основы языка разметки HTML",
+    "image": "/html.jpg",
+    "content": "HTML (HyperText Markup Language) - это язык разметки для создания веб-страниц...",
+    "questions": [
+      {
+        "id": "q1",
+        "text": "Что означает аббревиатура HTML?",
+        "options": [
+          "HyperText Markup Language",
+          "Home Tool Markup Language", 
+          "Hyperlinks and Text Markup Language"
+        ],
+        "correctAnswer": 0
+      },
+      {
+        "id": "q2", 
+        "text": "Какой тег используется для создания заголовка первого уровня?",
+        "options": [
+          "<h1>",
+          "<head>",
+          "<header>",
+          "<heading>"
+        ],
+        "correctAnswer": 0
+      }
+    ]
+  },
+  "2": {
+    "id": "2",
+    "title": "Структура HTML документа",
+    "description": "Основные элементы HTML документа",
+    "image": "/html.jpg", 
+    "content": "Каждый HTML документ должен иметь определенную структуру...",
+    "questions": [
+      {
+        "id": "q1",
+        "text": "Какой тег является корневым элементом HTML документа?",
+        "options": [
+          "<html>",
+          "<body>", 
+          "<head>",
+          "<root>"
+        ],
+        "correctAnswer": 0
+      }
+    ]
+  }
+}
